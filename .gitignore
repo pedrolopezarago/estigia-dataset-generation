@@ -1,0 +1,12 @@
+# Secrets and Credentials
+.env
+.env.local
+.env.*.local
+
+# Python standard ignores
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.DS_Store
