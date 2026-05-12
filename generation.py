@@ -9,6 +9,8 @@ import os
 load_dotenv()
 configure_logger()
 
+print("Loading dataset...")
+
 df = pd.read_csv("dataset_wikipedia_flat.txt", sep=" \|\|\| ", engine="python", header=None)
 df.columns = ["url", "title", "description"]
 
